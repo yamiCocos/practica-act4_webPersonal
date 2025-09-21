@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gustos adquiridos</title>
+        <style>
+            body { 
+                background-color: rgb(86, 86, 86);
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                margin: 20; 
+                padding: 20; 
+            }
+            header { /* Encabezado */
+                background-color: black; /* Fondo negro */
+                color: white; /* Texto blanco */
+                text-align: center; /* Centrar texto */
+                padding: 15px;
+            }
+            h1 {
+                margin: 15; /* márgenes */
+                padding: 10px 0; /* interno */
+                color: white;
+                text-align: center;
+            }
+            nav {
+                text-align: right; /* Alinear a la derecha */
+                padding: 10px; /* Espaciado interno */
+            }
+            nav a {
+                color: white;
+                text-decoration: none; /* Sin subrayado */
+                padding: 10px 15px; /* Espaciado interno */
+                border: 2px solid rgb(4, 52, 48); /* Borde blanco */
+                border-radius: 5px; /* Bordes redondeados */
+                transition: background-color 0.3s, color 0.3s; /* Transición suave */
+            }
+            nav a:hover {
+                background-color: rgb(10, 75, 72); /* Cambiar fondo al pasar el mouse */
+                color: rgb(247, 245, 245); /* Cambiar color del texto al pasar el mouse */
+            }
+            main {
+                display: flex; /* Activar el uso de grid */
+                flex-wrap: wrap;
+                gap: 20px; /* Espacio entre los cuadrantes */
+                justify-content: center;
+                padding: 20px;
+            }
+            table {
+                background-color: rgb(1, 20, 39); 
+                border-radius: 10px; 
+                box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); 
+                width: 40%; /* Espacio que ocupa la tabla  */
+                border-collapse: collapse; /* Colapsar bordes */
+            }
+            th, td {
+                padding: 10px; /* Espaciado interno */
+                color: white; /* Color del texto */
+                text-align: left; /* Alinear texto a la izquierda */
+            }
+            th {
+                background-color: rgb(8, 77, 86); /* Color de fondo para encabezados */
+                line-height: 1.5; /* Interlineado para encabezados */
+            }
+            caption {
+                font-size: 2.0em; /* Tamaño de fuente para el título de la tabla */
+                margin: 10px 0; /* Margen para separación */
+                color: rgb(102, 164, 181); /* Color del texto */
+                text-align: center; /* Centrar el título de la tabla */
+            }
+        </style>
+    </head>
+    <body>
+        <article id="contenido"></article>
+        <h1>Gustos</h1>
+        <hr>
+        <nav class="alinear-derecha">
+            <a href="Pagina_principal.html"class:boton-regresar>Regresar</a>
+        </nav>
+        <hr>
+
+        <table border="5">
+            <caption>Mascotas</caption> <!-- nombre de la tabla-->
+            <thead> <!--Partes de van  quedar en el encabezado de la tabla-->
+                <tr> <!-- datos que van a ir en encabezado de la tabla-->
+                    <th>Nombre</th> <!-- dato de 1a 1er columna-->
+                    <th>Gusta</th> <!-- dato de 2da 1er columna-->
+                    <th>No gusta</th> <!-- dato de a 1er columna-->
+                </tr>
+            </thead>
+            <tbody>
+                <tr> <!-- rowspan="3" -->
+                    <td>Caballo</td>
+                    <td></td>
+                    <td>**</td>
+                </tr>
+                <tr>
+                    <td>Gato</td>
+                    <td></td>
+                    <td>**</td>
+                </tr>
+                <tr>
+                    <td>Perro</td>
+                    <td rowspan="2">**</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Pez</td>
+                    <!-- <td></td>-->
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Pájaro</td>
+                    <td></td>
+                    <td>**</td>
+                </tr> 
+            </tbody>
+        </table>
+
+        <table border="3">
+            <caption>Deportes</caption>
+            <thead>
+                <tr> 
+                    <th>Nombre</th> 
+                    <th>Gusta</th> 
+                    <th>No gusta</th> 
+                </tr>
+            </thead>
+            <body>
+                <tr>
+                    <td>Basquetbol</td>
+                    <td></td>
+                    <td>**</td>
+                </tr>
+                <tr> 
+                    <td>Fútbol</td>
+                    <td>**</td> 
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Voleibol</td>
+                    <td>**</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Natación</td>
+                    <td>**</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Tennis</td>
+                    <td></td>
+                    <td>**</td>
+                </tr>
+            </body>
+        </table> 
+
+        <table border="5">
+            <caption>Géneros Musicales</caption>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Me encanta</th>
+                    <th>Me gusta</th>
+                    <th>Lo he escuchado</th>
+                    <th>No me gusta</th>
+                </tr>
+            </thead>
+            <body>        
+                <tr>
+                    <td>Banda</td>
+                    <td></td>
+                    <td>**</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Hip Hop</td>
+                    <td></td>
+                    <td></td>
+                    <td>**</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Rap</td>
+                    <td colspan="3">**</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Cumbia</td>
+                    <td></td>
+                    <td></td>
+                    <td>**</td>
+                    <td></td>
+                </tr>
+            </body>
+        </table>
+        
+    </body>
+</html>

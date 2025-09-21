@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> 
+        <title>hobbies que me representan</title>
+        <meta charset="UTF-8" >
+        <style>
+            body{ /* para color de fondo*/
+                background-color: rgb(86, 86, 86);
+                font-family: Arial, sans-serif;
+                margin: 1;
+                padding: 1;
+                line-height: 1.6;
+            }
+            .alinear-derecha {
+            text-align: right;
+            }
+            h1,h2,h3,h5,h4{ /*Letra de titulos */
+                color: white;
+            } 
+            header{ /*Encabezado*/
+                background-color: rgb(36, 36, 36);
+                color: white;
+                text-align: center;
+                padding: 15px;
+            }
+            main{
+                padding: 20px;
+                display: grid; /* Activar el uso de grid */
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Crear cuadrantes */
+                gap: 15px; /* Espacio entre los cuadrantes */ 
+            }
+            section{
+                background-color: rgb(118, 117, 117); 
+                padding: 15px; 
+                border-radius: 15px; 
+                box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); 
+                border: 2px solid rgba(255, 255, 255, 0.5); /* Borde blanco semitransparente */
+            }
+            nav a {
+            color: white; /* Color del texto */
+            background-color: transparent; /* Fondo transparente */
+            padding: 10px 15px; /* Espaciado interno */
+            text-decoration: none; /* Sin subrayado */
+            border-radius: 5px; /* Bordes redondeados */
+            transition: background-color 0.3s, color 0.3s; /* Transición suave */
+            }
+            nav a:hover {
+            background-color: rgb(2, 48, 42); /* Cambiar fondo al pasar el mouse */
+            color: rgb(247, 245, 245);
+            }
+
+            
+            
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Hobbies</h1><hr>
+            <nav class="alinear-derecha">
+                <a href="Pagina_principal.html">Regresar</a>
+            </nav>
+            <hr>
+        </header>
+        <main>
+            <section>
+                <h2>Libros Faboritos</h2>
+                <ol type="1">
+                    <li>Harry Potter</li>
+                    <li>Crepusculo</li>
+                    <li>Alicia en el pais de las maravillas</li>
+                    <li>50 sombras de grey</li>
+                    <li>Yo antes de ti</li>
+                </ol>
+            </section>
+            <section>
+                <h3>Comida que me gusta cocinar</h3>
+                <ul type="circle">
+                    <li>Enchiladas potosinas</li>
+                    <li>Omelette</li>
+                    <li>Chuleta ahumada en salsa verde</li>
+                    <li>Alitas adobadas</li>
+                    <li>Papas en gajo</li>
+                </ul>
+            </section>
+            <section>
+                <h4>Vacaciones Ideales</h4>
+                <ol type="I">
+                    <li>Playa</li>
+                    <li>Acampar</li>
+                    <li>Visitar pueblitos magicos</li>
+                </Ol>
+            </section>
+            <section>
+                <h5>Juegos de Mesa</h5>
+                <ul type="square">
+                    <li>Cartas</li>
+                    <ul type="circle">
+                        <li>Pocker</li>
+                        <li>Conquian</li>
+                        <li>Uno</li>
+                    </ul>
+                    <li>Monopoli</li>
+                    <li>Loteria</li>
+                </ul>
+            </section>
+        </main>
+    </body>
+</html>

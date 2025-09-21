@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Galerias de fotos</title>
+        <style>
+            body {
+                background-color: rgb(86, 86, 86);
+                font-family: Arial, sans-serif; /* Fuente */
+                margin: 20; /* márgenes */
+                padding: 20px; /* Espaciado interno */
+                line-height: 1.5;
+            }
+            header { /* Encabezado */
+                background-color: black; /* Fondo negro */
+                color: white; /* Texto blanco */
+                text-align: center; /* Centrar texto */
+                padding: 15px;
+            }
+            h1 {
+                margin: 20px 0; /* márgenes */
+                color: white;
+                text-align: center; /* Centrar el título */
+                font-size: 2em; /* Tamaño de fuente más grande */
+            }
+            nav {
+                text-align: right; /* Alinear a la derecha */
+                margin-bottom: 30px; /* Margen inferior */
+            }
+            nav a {
+                color: black; /* Color del texto */
+                text-decoration: none; /* Sin subrayado */
+                padding: 10px 15px; /* Espaciado interno */
+                border: 2px solid rgb(4, 52, 48); /* Borde */
+                border-radius: 5px; /* Bordes redondeados */
+                transition: background-color 0.3s, color 0.3s; /* Transición suave */
+                margin: 5px; /* Margen alrededor del botón */
+            }
+            nav a:hover {
+                background-color: rgb(10, 75, 72); /* Cambiar fondo al pasar el mouse */
+                color: rgb(247, 245, 245); /* Cambiar color del texto al pasar el mouse */
+            }
+            hr{
+                border: 1px solid rgb(4, 52, 48); /* Borde del hr más visible */
+                margin: 20px 0; /* Espaciado superior e inferior */
+            }
+            .galeria{
+                display: flex; /* Usar flexbox para la galería */
+                flex-wrap: wrap; /* Permitir que las imágenes se envuelvan */
+                justify-content: center; /* Centrar las imágenes */
+                gap: 20px; /* Espacio entre imágenes */
+            }
+            .galeria img {
+                width: 150px; /* Ancho fijo para las imágenes */
+                height: auto ; /* Mantener la relación de aspecto */
+                border-radius: 10px; /* Bordes redondeados para las imágenes */
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para dar profundidad */
+                transition: transform 0.3s; /* Transición suave para el efecto hover */
+            }
+            .galeria img:hover {
+                transform: scale(1.05); /* Efecto de zoom al pasar el mouse */
+            }   
+        </style>
+    </head>
+    <body>
+        <h1>Galeria de fotos</h1>
+        <hr>
+        <nav class="alinear-derecha">
+            <a href="Pagina_principal.html"class:boton-regresar>Regresar</a>
+        </nav> <hr>
+        <div class="galeria"> <!-- para agrupar todas las imágenes-->
+            <img src="atardecer.jpg" alt="Bello atardecer" style="max-width: 100%; height: auto;">
+            <img src="bautizo.jpg" alt="Bautizo de mi sobrino" style="max-width: 100%; height: auto;">
+            <img src="casaJesus.jpg" alt="Casa de mi hermano" style="max-width: 100%; height: auto;">
+            <img src="casual.jpg" alt="Casual" style="max-width: 100%; height: auto;">
+            <img src="coche.jpg" alt="Frente a coche" style="max-width: 100%; height: auto;">
+            <img src="escaleras.jpg" alt="Escaleras de vacaciones" style="max-width: 100%; height: auto;">
+            <img src="fiesta.webp" alt="Fiesta" style="max-width: 100%; height: auto;">
+            <img src="fotoMia.webp" alt="Arbol" style="max-width: 100%; height: auto;">
+            <img src="melaque.jpg" alt="Vcacaciones melaque" style="max-width: 100%; height: auto;">
+            <img src="paseo.jpg" alt="Cañada de negros" style="max-width: 100%; height: auto;">
+            <img src="repeticion.jpg" alt="Redes sociales" style="max-width: 100%; height: auto;">
+            <img src="roca.jpg" alt="Playa" style="max-width: 100%; height: auto;">
+            <img src="sala.webp" alt="Sala de mi casa" style="max-width: 100%; height: auto;">
+        </div>   
+    </body>
+</html>
